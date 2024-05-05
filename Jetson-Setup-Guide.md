@@ -8,6 +8,7 @@ All the information that is going to be covered on how to setup the Jetson Nano 
 
 ### Writing the Image to the microSD Card
 1. [Download](https://developer.nvidia.com/jetson-nano-sd-card-image) the Image
-2.
+2. Write your image into the microSD. 
+
 
 
