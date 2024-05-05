@@ -8,5 +8,7 @@ But before we get into that, let's get the Jetson setup. Click [here](https://gi
 
 If the Jetson Nano is already set up, you can skip to [setting up ROS2](https://github.com/CPP-F1TENTH-SDP/Hardware/wiki/Getting-the-Jetson-Ready-for-ROS2) on the Jetson Nano. It is still recommended to gloss over the Initial Setup section if this is your first time using the Jetson.
 
+[Here](https://github.com/CPP-F1TENTH-SDP/Hardware/wiki/Useful-ROS2-and-Docker-Commands) are some useful commands for ROS2 and Docker.
+
 
 
