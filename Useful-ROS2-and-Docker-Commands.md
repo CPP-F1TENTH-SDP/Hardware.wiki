@@ -68,3 +68,9 @@ docker run --name [name of container] -it [docker image]
 ```
 docker run -it [docker image]
 ```
+
+**Tmux-For multiple terminal**
+```
+tmux
+```
+[Here](https://tmuxcheatsheet.com/) is the tmux cheat sheet.
