@@ -95,9 +95,23 @@ ros2 launch f1tenth_gym_ros gym_bridge_launch.py
 If the simulator launches and you can interact with it, you're done! Everything was installed successfully!
 
 ## IMPORTANT NOTES ON ROCKER
-As of Spring of 2024, rocker created containers are destroyed after they are closed. Using --nocleanup as an argument keeps the container saved BUT after the Jetson Nano is turned off or restarted, the container is completely empty. From some research, it seems like the issue lies with the --volume argument. Please see if these issue can be resolved. [Here](https://github.com/osrf/rocker) is the rocker repository again in case.
+As of Spring of 2024, rocker created containers are destroyed after they are closed. Using --nocleanup as an argument keeps the container saved BUT after the Jetson Nano is turned off or restarted, the container is completely empty. From some research, it seems like the issue lies with the --volume argument. Please see if this problem can be resolved. [Here](https://github.com/osrf/rocker) is the rocker repository again in case.
 
 But as of right now, every new package needs to be copied into the new containers' src directory and colcon built to be able to run. The next section will touch on how to install new packages into a container.
 
 ## Installing New Packages into F1tenth Container
-For this
+For this section, the wall_follow package will be used as an example of the package being copied to the container.
+
+1.Open a new terminal and run the following command to make sure the container is running:
+```
+docker ps
+```
+or
+```
+docker ps -a
+```
+
+2. If the container is running, use that same terminal or a new one to run the following copy command. The layout goes as follows: docker cp [package dir (on host machine)] [name of container]:[container dir]
+```
+docker cp  /home/f1tenth/Desktop/wall_follow f1tenth:/sim_ws/src
+```
