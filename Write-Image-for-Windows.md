@@ -1,4 +1,3 @@
-## Writing Image for WINDOWS
 1. [Download](https://www.sdcard.org/downloads/formatter_4/eula_windows/) and launch SD Memory Card Formatter for Windows
 2. Insert microSD card and select card drive on the formatter
 3. Select "Quick Format"
