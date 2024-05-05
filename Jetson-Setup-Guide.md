@@ -11,6 +11,7 @@ All the information that is going to be covered on how to set up the Jetson Nano
 1. [Download](https://developer.nvidia.com/jetson-nano-sd-card-image) the Image
 2. Write your image into the microSD. 
    * [Click Here](https://github.com/CPP-F1TENTH-SDP/Hardware/wiki/Write-Image-for-Windows) for Windows
+   * [Clicke Here](https://github.com/CPP-F1TENTH-SDP/Hardware/wiki/Write-Image-for-MACOS) for MacOS
 
 
 
