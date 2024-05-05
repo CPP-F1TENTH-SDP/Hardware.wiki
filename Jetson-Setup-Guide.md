@@ -18,5 +18,13 @@ All the information that is going to be covered on how to set up the Jetson Nano
    * [Click Here](https://github.com/CPP-F1TENTH-SDP/Hardware/wiki/Write-Image-for-MACOS) for MacOS
    * [Click Here](https://github.com/CPP-F1TENTH-SDP/Hardware/wiki/Write-Image-for-LINUX) for Linux
 
+### Initial Setup
+1. Insert the microSD card with the image already written on into the Nano's slot
+2. Plug in HDMI/Display Port cable
+3. Plug in the Mouse and Keyboard
+4. Plug in Micro-USB/Barrel Jack Connector
+   * NOTE: There is a jumper near the Barrel Jack Connector, if you are going to be using the Barrel Jack for power, make sure pin J48 has that jumper on both pins. This makes the Jetson Nano get power from the Barrel Jack instead of the micro-USB port.  
+5. A green LED should turn on next to the Micro-USB port
+
 
 
