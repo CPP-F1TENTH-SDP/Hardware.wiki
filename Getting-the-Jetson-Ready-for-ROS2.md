@@ -115,3 +115,16 @@ docker ps -a
 ```
 docker cp  /home/f1tenth/Desktop/wall_follow f1tenth:/sim_ws/src
 ```
+After the package is copied, run colcon build and source after:
+```
+colcon build
+```
+```
+source /opt/ros/foxy/setup.bash
+source install/local_setup.bash
+```
+
+Now wall_follow should be accessible:
+```
+ros2 run wall_follow wall_follow
+```
