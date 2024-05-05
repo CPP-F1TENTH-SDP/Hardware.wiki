@@ -68,3 +68,36 @@ cd ~/rocker_venv
 pip install wheel
 pip install git+https://github.com/osrf/rocker.git
 ```
+Rocker is now installed
+
+## Running F1tenth Container with Rocker
+The following command will activate the rocker environment:
+```
+. ~/rocker_venv/bin/activate
+```
+
+Below is an example rocker command with the f1tenth_gym_ros image being located in the Desktop directory:
+```
+rocker --x11 --volume .:/sim_ws/src/f1tenth_gym_ros/home/f1tenth/Desktop/f1tenth_gym_ros --name f1tenth -- f1tenth_gym_ros
+```
+
+Now source. This will allow you to run commands like *ros2 run* or *ros2 launch*:
+```
+source /opt/ros/foxy/setup.bash
+source install/local_setup.bash
+```
+
+Test the F1tenth simulator with the following command (it might take some time to boot up the first time after startup).
+```
+ros2 launch f1tenth_gym_ros gym_bridge_launch.py
+```
+
+If the simulator launches and you can interact with it, you're done! Everything was installed successfully!
+
+## IMPORTANT NOTES ON ROCKER
+As of Spring of 2024, rocker created containers are destroyed after they are closed. Using --nocleanup as an argument keeps the container saved BUT after the Jetson Nano is turned off or restarted, the container is completely empty. From some research, it seems like the issue lies with the --volume argument. Please see if these issue can be resolved. [Here](https://github.com/osrf/rocker) is the rocker repository again in case.
+
+But as of right now, every new package needs to be copied into the new containers' src directory and colcon built to be able to run. The next section will touch on how to install new packages into a container.
+
+## Installing New Packages into F1tenth Container
+For this
