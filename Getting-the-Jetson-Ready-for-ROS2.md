@@ -14,6 +14,17 @@ sudo apt install gedit
 ```
 sudo apt install vim
 ```
+These are both very useful text editors. They will be helpful when editing code, writing bash scripts, etc.
+
+To open these files with gedit:
+```
+gedit file1.txt
+```
+To open a file with vim:
+```
+vim file1.txt
+```
+
 
 ## Setting Up F1Tenth Docker Image
 ```
