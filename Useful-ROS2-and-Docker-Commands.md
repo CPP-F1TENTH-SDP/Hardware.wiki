@@ -40,6 +40,11 @@ docker ps
 docker ps -a
 ```
 
+**Build Docker Image**
+```
+docker build [docker image name]
+```
+
 **Copy files from Host Machine to Docker Container**
 ```
 docker cp [Host Dir of File] [name of id or container]:[Dir of Container]
