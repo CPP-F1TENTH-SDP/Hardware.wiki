@@ -29,7 +29,7 @@ ros2 launch f1tenth_gym_ros gym_bridge_launch.py
 . ~/rocker_venv/bin/activate
 ```
 ```
-rocker --x11 --volume .:/sim_ws/src/f1tenth_gym_ros/home/f1tenth/Desktop/f1tenth_gym_ros --name f1tenth --image-name f1tenth_gym_ros -- f1tenth_gym_ros
+rocker --x11 --volume .:/sim_ws/src/f1tenth_gym_ros/home/f1tenth/Desktop/f1tenth_gym_ros --name f1tenth f1tenth_gym_ros
 ```
 
 **Check Docker Containers (First one checks running containers and seconds shows all containers)**
