@@ -1,5 +1,6 @@
 Jetson Nano Start Guide: https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit
 
+## Power
 The Jetson Nano needs a power supply of at least 5V=2A and can handle up to 5V=4A. Depending on the power supply you choose, the Jetson Nano's power inputs are either Micro USB or a DC barrel jack.
 
 For more detailed information on power recommendations and inputs, refer to: https://forums.developer.nvidia.com/t/power-supply-considerations-for-jetson-nano-developer-kit/71637.
