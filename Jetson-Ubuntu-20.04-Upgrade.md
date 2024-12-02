@@ -1,6 +1,8 @@
 ## Operating System
 The original operating system provided by Nvidia is Ubuntu 18.04. However, this is slightly outdated for ROS2 Foxy, which the F1Tenth project is based on and requires Ubuntu 20.04
 
+Password: _**jetson**_
+
 ## Ubuntu 20.04 Install
 1. Navigate to https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image and scroll down until you see "Installation".
 2. Read through the requirements and download the image provided from their "Sync".
